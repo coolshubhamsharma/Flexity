@@ -14,7 +14,7 @@ assistants.
 
 ------------------------------------------------------------------------
 
-<img src="./image3.png"/>
+<img src="./image1.png"/>
 
 ## Key Features
 
@@ -38,7 +38,7 @@ PDFs - Reading and analyzing sources
 -   Supports PDF and web sources
 -   Source cards with metadata
 
-<img src="./image1.png"/>
+<img src="./image3.png"/>
 
 ### 4. Interactive PDF Viewer
 
